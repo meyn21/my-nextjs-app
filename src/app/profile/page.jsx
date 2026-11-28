@@ -11,7 +11,7 @@ export default function Profile() {
           src="hachiware.jpg"
           className="rounded-full w-24 h-24 object-cover border-2"
         ></img>
-        <p className="text-xl font-bold text-gray-800 left-1">My Profile</p>
+        <p className="text-xl font-bold text-gray-800 left-1">My</p>
         <p className="font-bold text-gray-800 mt-2">Name: Heroyuki B. Ballos</p>
         <p className="font-bold text-gray-800 mt-2">Age: 19</p>
         <p className="font-bold text-gray-800 mt-2">
